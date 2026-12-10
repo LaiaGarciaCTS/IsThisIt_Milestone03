@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
@@ -27,11 +28,15 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        _direction = new Vector3(Input.GetAxisRaw("Horizontal"), 0f, Input.GetAxisRaw("Vertical")).normalized;
-        bool isGrounded = Physics.CheckSphere(_groundCheck.position, _groundCheckRadius, _groundMask);
-        _animator.SetBool("isJumping", !isGrounded);
+        var kb = Keyboard.current;
+        float h = (kb.dKey.isPressed ? 1 : 0) - (kb.aKey.isPressed ? 1 : 0);
+        float v = (kb.wKey.isPressed ? 1 : 0) - (kb.sKey.isPressed ? 1 : 0);
+        _direction = new Vector3(h, 0f, v).normalized;
 
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        bool isGrounded = Physics.CheckSphere(_groundCheck.position, _groundCheckRadius, _groundMask);
+        if (_animator != null) _animator.SetBool("isJumping", !isGrounded);
+
+        if (kb.spaceKey.wasPressedThisFrame && isGrounded)
         {
             _rigidbody.AddForce(-_gravityBody.GravityDirection * _jumpForce, ForceMode.Impulse);
         }

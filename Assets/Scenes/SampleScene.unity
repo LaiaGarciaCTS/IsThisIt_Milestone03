@@ -119,118 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &57253785
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 57253786}
-  - component: {fileID: 57253788}
-  - component: {fileID: 57253787}
-  m_Layer: 3
-  m_Name: NPC_3
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &57253786
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 57253785}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1028396533}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &57253787
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 57253785}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5487d38ef1891b44bda8374cc977da0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPC
-  animator: {fileID: 0}
-  speed: 2
-  turnSpeed: 90
-  minStateTime: 2
-  maxStateTime: 5
-  idleChance: 0.3
-  obstacleDistance: 1.2
---- !u!114 &57253788
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 57253785}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
---- !u!1 &284648438
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 284648439}
-  - component: {fileID: 284648440}
-  m_Layer: 3
-  m_Name: Biblioteca
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &284648439
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 284648438}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1028396533}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &284648440
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 284648438}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
 --- !u!1 &317325342
 GameObject:
   m_ObjectHideFlags: 0
@@ -241,10 +129,11 @@ GameObject:
   m_Component:
   - component: {fileID: 317325344}
   - component: {fileID: 317325345}
+  - component: {fileID: 317325352}
   - component: {fileID: 317325349}
   - component: {fileID: 317325348}
-  - component: {fileID: 317325347}
-  - component: {fileID: 317325346}
+  - component: {fileID: 317325350}
+  - component: {fileID: 317325351}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -280,46 +169,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95c2ce8ffe845d349afe195d02346f56, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WorldMover
-  planet: {fileID: 1028396533}
-  planetData: {fileID: 1028396536}
-  animator: {fileID: 862660349}
-  planetLayer:
-    m_Bits: 64
-  model: {fileID: 862660350}
-  runSpeed: 6
-  modelTurnSpeed: 12
-  heightSmooth: 15
-  currentSpeed: 0
---- !u!114 &317325346
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 317325342}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9557e361d112f746aad7d4f892bcca7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  animator: {fileID: 862660349}
-  walkSpeed: 6
-  turnSpeed: 120
---- !u!114 &317325347
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 317325342}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 938893d3c55ff6049b2a12c1e95ee783, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityBody
-  planet: {fileID: 1028396538}
-  alignToPlanet: 1
-  freezeRotation: 1
 --- !u!136 &317325348
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -365,77 +214,63 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 1
+  m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 112
   m_CollisionDetection: 0
---- !u!1 &682275241
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 682275242}
-  - component: {fileID: 682275244}
-  - component: {fileID: 682275243}
-  m_Layer: 3
-  m_Name: NPC_4
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &682275242
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 682275241}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1028396533}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &682275243
+--- !u!114 &317325350
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 682275241}
+  m_GameObject: {fileID: 317325342}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5487d38ef1891b44bda8374cc977da0, type: 3}
+  m_Script: {fileID: 11500000, guid: d9557e361d112f746aad7d4f892bcca7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPC
-  animator: {fileID: 0}
-  speed: 2
-  turnSpeed: 90
-  minStateTime: 2
-  maxStateTime: 5
-  idleChance: 0.3
-  obstacleDistance: 1.2
---- !u!114 &682275244
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  _groundMask:
+    serializedVersion: 2
+    m_Bits: 64
+  _groundCheck: {fileID: 1272685141}
+  _cam: {fileID: 963194228}
+  _animator: {fileID: 0}
+--- !u!114 &317325351
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 682275241}
+  m_GameObject: {fileID: 317325342}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
+  m_Script: {fileID: 11500000, guid: 938893d3c55ff6049b2a12c1e95ee783, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
+  m_EditorClassIdentifier: Assembly-CSharp::GravityBody
+--- !u!95 &317325352
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 317325342}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a5c07eaf5ec33e047845b0fc94bcb100, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &705507993
 GameObject:
   m_ObjectHideFlags: 0
@@ -591,203 +426,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 863959180}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1964413160}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 57253786}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 682275242}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 904816663}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1073298950}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 284648439}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1961703061}
+    m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1028396537}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1028396536}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1028396538}
   m_SourcePrefab: {fileID: 100100000, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
---- !u!1 &862660344 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7751093480186231737, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
-  m_PrefabInstance: {fileID: 1643443633}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &862660345
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 862660344}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 509c6a03d2854c34b9375250a483c8e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Cuerpogravitatorio
-  planet: {fileID: 0}
-  rb: {fileID: 0}
---- !u!95 &862660349 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 4585312299385296474, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
-  m_PrefabInstance: {fileID: 1643443633}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &862660350 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6979096012021883139, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
   m_PrefabInstance: {fileID: 1643443633}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &863959179
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 863959180}
-  - component: {fileID: 863959182}
-  - component: {fileID: 863959181}
-  m_Layer: 3
-  m_Name: NPC_1
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &863959180
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 863959179}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1028396533}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &863959181
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 863959179}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5487d38ef1891b44bda8374cc977da0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPC
-  animator: {fileID: 0}
-  speed: 2
-  turnSpeed: 90
-  minStateTime: 2
-  maxStateTime: 5
-  idleChance: 0.3
-  obstacleDistance: 1.2
---- !u!114 &863959182
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 863959179}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
---- !u!1 &904816662
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 904816663}
-  - component: {fileID: 904816665}
-  - component: {fileID: 904816664}
-  m_Layer: 3
-  m_Name: NPC_5
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &904816663
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 904816662}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1028396533}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &904816664
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 904816662}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5487d38ef1891b44bda8374cc977da0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPC
-  animator: {fileID: 0}
-  speed: 2
-  turnSpeed: 90
-  minStateTime: 2
-  maxStateTime: 5
-  idleChance: 0.3
-  obstacleDistance: 1.2
---- !u!114 &904816665
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 904816662}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
 --- !u!1 &963194225
 GameObject:
   m_ObjectHideFlags: 0
@@ -923,35 +575,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 963194225}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f04812615256b4144b32d48a197b260d, type: 3}
+  m_Script: {fileID: 0}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetCamera
-  target: {fileID: 862660350}
-  offset: {x: 0, y: 3, z: -6}
-  lookHeight: 1.5
-  followSpeed: 10
 --- !u!1 &1028396532 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
   m_PrefabInstance: {fileID: 715986220}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &1028396533 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 22452b8b524d5f04790aa965526433c2, type: 3}
-  m_PrefabInstance: {fileID: 715986220}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1028396536
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1028396532}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9646ef4d342a04d4d818b6549802f10f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Planet
 --- !u!64 &1028396537
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -983,12 +614,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1028396532}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
+  m_Script: {fileID: 11500000, guid: 690cdbd14dc4eb146bdde9968adf4e8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
---- !u!1 &1073298949
+--- !u!1 &1272685140
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -996,44 +625,29 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1073298950}
-  - component: {fileID: 1073298951}
-  m_Layer: 3
-  m_Name: Caja_1
+  - component: {fileID: 1272685141}
+  m_Layer: 0
+  m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1073298950
+--- !u!4 &1272685141
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1073298949}
+  m_GameObject: {fileID: 1272685140}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
+  m_LocalPosition: {x: 0, y: -0.071, z: 0.104}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1028396533}
+  m_Father: {fileID: 862660350}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1073298951
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1073298949}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
 --- !u!1001 &1643443633
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1123,15 +737,16 @@ PrefabInstance:
     - {fileID: 1052897323187504998, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
     - {fileID: 7808503161545138731, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
     - {fileID: 448588715384700898, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
+    - {fileID: 4585312299385296474, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
     m_RemovedGameObjects:
     - {fileID: 6316123127330128955, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7751093480186231737, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6979096012021883139, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 862660345}
+      addedObject: {fileID: 1272685141}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c516a35d2906c364ab3c0ab14ffab4ce, type: 3}
---- !u!1 &1961703060
+--- !u!1 &1977896117
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1139,110 +754,66 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1961703061}
-  - component: {fileID: 1961703062}
-  m_Layer: 3
-  m_Name: Museo
+  - component: {fileID: 1977896120}
+  - component: {fileID: 1977896119}
+  - component: {fileID: 1977896118}
+  m_Layer: 0
+  m_Name: GravityAreaPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1961703061
+--- !u!114 &1977896118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977896117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14962490ff57a04498945dc7d277edd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GravityAreaPoint
+  _priority: 0
+  _center: {x: 0, y: 0, z: 0}
+--- !u!65 &1977896119
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977896117}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1977896120
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1961703060}
+  m_GameObject: {fileID: 1977896117}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -185.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1028396533}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1961703062
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1961703060}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
---- !u!1 &1964413159
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1964413160}
-  - component: {fileID: 1964413162}
-  - component: {fileID: 1964413161}
-  m_Layer: 3
-  m_Name: NPC_2
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1964413160
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1964413159}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.53311276, y: -0.0758336, z: 0}
-  m_LocalScale: {x: 303.69766, y: 303.69763, z: 303.69763}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1028396533}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1964413161
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1964413159}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5487d38ef1891b44bda8374cc977da0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPC
-  animator: {fileID: 0}
-  speed: 2
-  turnSpeed: 90
-  minStateTime: 2
-  maxStateTime: 5
-  idleChance: 0.3
-  obstacleDistance: 1.2
---- !u!114 &1964413162
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1964413159}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a54f337c11015df449e5d28a91a58080, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityAttractor
-  gravity: -9.81
-  alignSpeed: 12
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1251,3 +822,4 @@ SceneRoots:
   - {fileID: 705507995}
   - {fileID: 715986220}
   - {fileID: 317325344}
+  - {fileID: 1977896120}
